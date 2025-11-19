@@ -10,10 +10,10 @@ I'm building projects while learning HTML,CSS,JavaScript,React...
 If anyone is looking for an intern I'm open to work :)
 
 ⚡ Fun fact: 
-   I'm married and have a son
-   I read A LOT of books especially Fantasy
-   I love coffee
-   Jujutsu Kaisen and Demon Slayer are my favorite animes
+   - I'm married and have a son
+   - I read A LOT of books especially Fantasy
+   - I love coffee
+   - Jujutsu Kaisen and Demon Slayer are my favorite animes
    
  
 
