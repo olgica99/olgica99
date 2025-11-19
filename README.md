@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**olgica99/olgica99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Olgica, front-end web developer based in North Macedonia.
 
-Here are some ideas to get you started:
+I'm currently re-learning everything i studied for in 2022.
+After pausing my studying for 2.5 years I'm entering the IT world again.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building projects while learning HTML,CSS,JavaScript,React...
+
+If anyone is looking for an intern I'm open to work :)
+
+⚡ Fun fact: 
+   I'm married and have a son
+   I read A LOT of books especially Fantasy
+   I love coffee
+   Jujutsu Kaisen and Demon Slayer are my favorite animes
+   
+ 
+
